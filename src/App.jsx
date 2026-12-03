@@ -3,7 +3,7 @@ import Navbar from './components/Navbar.jsx';
 import './App.css';
 import Home from './components/Home.jsx';
 import Tests from './components/Tests.jsx';
-import QuizCard from './components/QuizCard.jsx';
+import QuizCard from './components/QuizTypeCard.jsx';
 
 function App() {
 
