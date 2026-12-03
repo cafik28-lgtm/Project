@@ -1,0 +1,45 @@
+.short-pony-card {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    column-gap: 14px;
+    align-content: center;
+    align-items: center;
+
+    padding: 10px 14px;
+    border-radius: 16px;
+    border: 2px solid #bcdcf5;
+    background: linear-gradient(135deg, #ffffff 0%, #eaf5ff 100%);
+    box-shadow: 0 3px 8px rgba(130, 180, 225, 0.25);
+
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.short-pony-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(130, 180, 225, 0.4);
+}
+
+.short-pony-image {
+    grid-row: 1 / span 2;
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    border-radius: 12px;
+    background-color: #f4faff;
+    border: 1px solid #d6ebfb;
+}
+
+.short-pony-name {
+    margin: 0;
+    align-self: end;
+    color: #5b8fc4;
+    font-size: 18px;
+}
+
+.short-pony-kind {
+    margin: 4px 0 0;
+    align-self: start;
+    font-style: italic;
+    font-size: 14px;
+    color: #8db4d9;
+}

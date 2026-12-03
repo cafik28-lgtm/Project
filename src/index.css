@@ -1,0 +1,10 @@
+body {
+    margin: 15px;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #eaf5ff 0%, #bad0e2 100%);
+    background-attachment: fixed;
+}
+
+* {
+    cursor: url('./assets/custom-cursor.png') 16 16, pointer;
+}

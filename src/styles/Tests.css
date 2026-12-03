@@ -1,0 +1,51 @@
+.tests {
+    margin-top: 16px;
+    padding: 20px 24px 28px;
+    border-radius: 24px;
+    border: 2px solid #bcdcf5;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.65) 0%, rgba(234, 245, 255, 0.85) 100%);
+    box-shadow: 0 6px 18px rgba(130, 180, 225, 0.3);
+}
+
+.tests h1 {
+    margin: 0 0 20px;
+    text-align: center;
+    color: #5b8fc4;
+    font-size: 34px;
+    text-shadow: 2px 2px 0 #ffffff;
+}
+
+.tests-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 14px;
+}
+
+.test-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 200px;
+    padding: 16px 18px;
+    box-sizing: border-box;
+
+    text-align: center;
+    text-decoration: none;
+    color: #3f6fa3;
+    font-size: 20px;
+    font-weight: bold;
+
+    border-radius: 16px;
+    border: 2px solid #9cc6e8;
+    background: linear-gradient(135deg, #d6ebfb 0%, #bcdcf5 100%);
+    box-shadow: 0 3px 8px rgba(110, 160, 210, 0.3);
+
+    transition: transform 0.2s, box-shadow 0.2s, color 0.2s;
+}
+
+.test-link:hover {
+    transform: translateY(-3px);
+    color: #2f5f94;
+    box-shadow: 0 8px 16px rgba(110, 160, 210, 0.45);
+}

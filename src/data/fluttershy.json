@@ -1,0 +1,93 @@
+{
+  "title": "How Well Do You Know Fluttershy?",
+  "type": "quiz",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which Element of Harmony does Fluttershy represent?",
+      "options": ["Honesty", "Kindness", "Generosity", "Loyalty"],
+      "correct": 1
+    },
+    {
+      "id": 2,
+      "question": "What type of pony is Fluttershy?",
+      "options": ["Earth pony", "Unicorn", "Pegasus", "Alicorn"],
+      "correct": 2
+    },
+    {
+      "id": 3,
+      "question": "What is the name of Fluttershy's pet bunny?",
+      "options": ["Winona", "Angel", "Owlowiscious", "Gummy"],
+      "correct": 1
+    },
+    {
+      "id": 4,
+      "question": "What is on Fluttershy's cutie mark?",
+      "options": ["Three butterflies", "Three apples", "A lightning bolt", "Three diamonds"],
+      "correct": 0
+    },
+    {
+      "id": 5,
+      "question": "Where does Fluttershy live?",
+      "options": [
+        "In a castle",
+        "In a cottage near the Everfree Forest",
+        "On a farm",
+        "In the Golden Oak Library"
+      ],
+      "correct": 1
+    },
+    {
+      "id": 6,
+      "question": "What is the name of Fluttershy's younger brother?",
+      "options": ["Soarin", "Flash Sentry", "Zephyr Breeze", "Big McIntosh"],
+      "correct": 2
+    },
+    {
+      "id": 7,
+      "question": "Which former villain did Fluttershy help reform with kindness?",
+      "options": ["King Sombra", "Discord", "Queen Chrysalis", "Lord Tirek"],
+      "correct": 1
+    },
+    {
+      "id": 8,
+      "question": "What does Fluttershy turn into in the episode \"Bats!\"?",
+      "options": ["Flutterfly", "Flutterbat", "Fluttermoth", "Flutterowl"],
+      "correct": 1
+    },
+    {
+      "id": 9,
+      "question": "Which instrument does Fluttershy play in the Rainbooms in Equestria Girls?",
+      "options": ["Guitar", "Drums", "Tambourine", "Keytar"],
+      "correct": 2
+    },
+    {
+      "id": 10,
+      "question": "What subject does Fluttershy teach at the School of Friendship?",
+      "options": ["Magic", "Kindness", "Flight", "Baking"],
+      "correct": 1
+    }
+  ],
+  "results": [
+    {
+      "min": 0,
+      "title": "Just Visiting",
+      "description": "You are only starting to get to know Fluttershy. Time to rewatch some episodes!"
+    },
+    {
+      "min": 4,
+      "title": "Friend of the Animals",
+      "description": "You know Fluttershy pretty well, but she still has a few secrets left for you."
+    },
+    {
+      "min": 7,
+      "title": "True Fluttershy Fan",
+      "description": "Impressive! You know almost everything about the kindest pony in Ponyville."
+    },
+    {
+      "min": 10,
+      "title": "Element of Kindness",
+      "description": "Perfect score! Fluttershy would give you a big, gentle hug."
+    }
+  ]
+}

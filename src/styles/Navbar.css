@@ -1,0 +1,82 @@
+.navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 10px 24px;
+    border-radius: 24px;
+    border: 2px solid #bcdcf5;
+    background: linear-gradient(135deg, #eaf5ff 0%, #d6ebfb 100%);
+    box-shadow: 0 6px 18px rgba(130, 180, 225, 0.3);
+}
+
+.nav-brand h2 {
+    margin: 0;
+    color: #5b8fc4;
+    font-size: 30px;
+    text-shadow: 2px 2px 0 #ffffff;
+}
+
+.nav-links {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    text-decoration: none;
+    color: #6a9fd0;
+    font-size: 25px;
+    font-weight: bold;
+    margin-right: 20px;
+
+    background-image: url('../assets/button-bg.png');
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    width: 25vh;
+    height: 18vh;
+
+    transition: transform 0.2s, filter 0.2s;
+}
+
+.nav-links a:hover {
+    transform: translateY(-4px) scale(1.04);
+}
+
+.nav-links a.active {
+    filter: brightness(0.82) saturate(1.2) hue-rotate(-5deg);
+    color: #2f5f94;
+}
+
+.music-btn {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    height: 18vh;
+    width: 25vh;
+    appearance: none;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: transform 0.2s;
+}
+
+.music-btn:hover {
+    transform: scale(1.08);
+}
+
+.music-btn img {
+    height: 50%;
+    width: auto;
+    pointer-events: none;
+}

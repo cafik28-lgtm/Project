@@ -1,0 +1,116 @@
+{
+  "title": "Which Mane 6 Pony Are You?",
+  "type": "personality",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is your perfect Saturday?",
+      "options": [
+        { "text": "Throwing a surprise party for my friends", "character": "pinkie" },
+        { "text": "Reading a good book in a quiet library", "character": "twilight" },
+        { "text": "Working hard on the farm", "character": "applejack" },
+        { "text": "Practicing awesome tricks in the sky", "character": "rainbow" },
+        { "text": "Taking care of animals in my garden", "character": "fluttershy" },
+        { "text": "Designing a brand new dress", "character": "rarity" }
+      ]
+    },
+    {
+      "id": 2,
+      "question": "How would your friends describe you?",
+      "options": [
+        { "text": "Gentle and kind", "character": "fluttershy" },
+        { "text": "Smart and organized", "character": "twilight" },
+        { "text": "Fun and full of energy", "character": "pinkie" },
+        { "text": "Honest and hardworking", "character": "applejack" },
+        { "text": "Elegant and generous", "character": "rarity" },
+        { "text": "Brave and competitive", "character": "rainbow" }
+      ]
+    },
+    {
+      "id": 3,
+      "question": "What scares you the most?",
+      "options": [
+        { "text": "Being unprepared for something important", "character": "twilight" },
+        { "text": "Speaking in front of a huge crowd", "character": "fluttershy" },
+        { "text": "Losing a big competition", "character": "rainbow" },
+        { "text": "Having no one to celebrate with", "character": "pinkie" },
+        { "text": "Letting my family down", "character": "applejack" },
+        { "text": "Ruining my perfect outfit", "character": "rarity" }
+      ]
+    },
+    {
+      "id": 4,
+      "question": "Where would you most like to spend your time?",
+      "options": [
+        { "text": "A cozy boutique full of fabrics", "character": "rarity" },
+        { "text": "A bakery full of sweets", "character": "pinkie" },
+        { "text": "A quiet cottage near the forest", "character": "fluttershy" },
+        { "text": "An apple orchard", "character": "applejack" },
+        { "text": "A stadium in the clouds", "character": "rainbow" },
+        { "text": "A huge library", "character": "twilight" }
+      ]
+    },
+    {
+      "id": 5,
+      "question": "Your friend is in trouble. What do you do?",
+      "options": [
+        { "text": "Roll up my sleeves and help them work it out", "character": "applejack" },
+        { "text": "Cheer them up with a surprise", "character": "pinkie" },
+        { "text": "Research the problem and make a plan", "character": "twilight" },
+        { "text": "Sit with them quietly and comfort them", "character": "fluttershy" },
+        { "text": "Rush in right away to save the day", "character": "rainbow" },
+        { "text": "Give them a thoughtful gift and my full support", "character": "rarity" }
+      ]
+    },
+    {
+      "id": 6,
+      "question": "Which motto fits you best?",
+      "options": [
+        { "text": "Knowledge is the best adventure", "character": "twilight" },
+        { "text": "Always be yourself, and be awesome", "character": "rainbow" },
+        { "text": "A little kindness goes a long way", "character": "fluttershy" },
+        { "text": "A smile makes everything better", "character": "pinkie" },
+        { "text": "Always tell the truth and keep your word", "character": "applejack" },
+        { "text": "Generosity is the most beautiful thing", "character": "rarity" }
+      ]
+    },
+    {
+      "id": 7,
+      "question": "Which pet would you choose?",
+      "options": [
+        { "text": "A fluffy bunny", "character": "fluttershy" },
+        { "text": "A loyal farm dog", "character": "applejack" },
+        { "text": "A fancy white cat", "character": "rarity" },
+        { "text": "A wise owl", "character": "twilight" },
+        { "text": "A pet alligator", "character": "pinkie" },
+        { "text": "A speedy tortoise", "character": "rainbow" }
+      ]
+    }
+  ],
+  "results": {
+    "twilight": {
+      "name": "Twilight Sparkle",
+      "description": "You are smart, organized and always curious. You love learning new things and helping your friends with your knowledge."
+    },
+    "rainbow": {
+      "name": "Rainbow Dash",
+      "description": "You are brave, fast and loyal. You love a challenge and never give up on your friends."
+    },
+    "pinkie": {
+      "name": "Pinkie Pie",
+      "description": "You are the life of the party! Your energy and your big smile make everyone around you happy."
+    },
+    "rarity": {
+      "name": "Rarity",
+      "description": "You are elegant, creative and incredibly generous. You always find a way to make things beautiful."
+    },
+    "applejack": {
+      "name": "Applejack",
+      "description": "You are honest, hardworking and dependable. People know they can always count on you."
+    },
+    "fluttershy": {
+      "name": "Fluttershy",
+      "description": "You are gentle, caring and kind to everyone. You may be shy, but your heart is huge."
+    }
+  }
+}

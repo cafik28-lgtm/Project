@@ -1,0 +1,57 @@
+.info-short-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    padding: 16px 14px;
+    text-align: center;
+    border-radius: 16px;
+    border: 2px solid #9cc6e8;
+    background: linear-gradient(135deg, #d6ebfb 0%, #bcdcf5 100%);
+    box-shadow: 0 3px 8px rgba(110, 160, 210, 0.3);
+
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.info-short-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(110, 160, 210, 0.45);
+}
+
+.info-short-card-name {
+    margin: 0;
+    color: #3f6fa3;
+    font-size: 20px;
+    text-shadow: 1px 1px 0 #ffffff;
+}
+
+.info-short-card-url {
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: 2px solid #9cc6e8;
+    background-color: #f4faff;
+    color: #5b8fc4;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.info-short-card-url:hover {
+    background-color: #ffffff;
+    color: #2f5f94;
+}
+
+.info-short-card p {
+    margin: 0;
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: 2px dashed #9cc6e8;
+    background-color: rgba(255, 255, 255, 0.5);
+    font-size: 14px;
+    font-style: italic;
+    color: #3f6fa3;
+}
